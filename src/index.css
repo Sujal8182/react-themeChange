@@ -1,0 +1,12 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 150px;
+    height: 60px;
+    font-size: 18px;
+    border-radius: 30px;
+}
